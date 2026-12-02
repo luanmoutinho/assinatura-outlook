@@ -81,27 +81,27 @@ async function inserirAssinatura(event, isAutomatico = false) {
     <td valign="middle" width="540" style="background-color:transparent;padding:0;">
       <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;background-color:transparent;">
         <tr>
-          <td valign="middle" width="172" style="width:172px;padding:10px 0;">
-            <table cellpadding="0" cellspacing="0" border="0" width="172" style="border-collapse:collapse;">
+          <td valign="middle" width="180" style="width:180px;padding:10px 0;">
+            <table cellpadding="0" cellspacing="0" border="0" width="180" style="border-collapse:collapse;">
               <tr>
-                <td colspan="3" align="center" style="padding:0 0 6px 0;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_LogoGEPv15.png" width="166" style="display:block;border:0;width:166px;height:auto;" alt="Grupo Engenharia EP">
+                <td colspan="3" align="center" style="padding:0 12px 6px 12px;">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_LogoGEPv15.png" width="156" style="display:block;border:0;width:156px;height:auto;margin:0 auto;" alt="Grupo Engenharia EP">
                 </td>
               </tr>
               <tr>
-                <td width="52" align="left" style="width:52px;padding:2px 0 0 0;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO9001new.png" width="52" style="display:block;border:0;width:52px;height:auto;" alt="ISO 9001">
+                <td width="60" align="center" style="width:60px;padding:2px 4px 0 4px;">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO9001new.png" width="48" style="display:block;border:0;width:48px;height:auto;margin:0 auto;" alt="ISO 9001">
                 </td>
                 <td width="60" align="center" style="width:60px;padding:2px 4px 0 4px;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO14001new.png" width="52" style="display:block;border:0;width:52px;height:auto;" alt="ISO 14001">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO14001new.png" width="48" style="display:block;border:0;width:48px;height:auto;margin:0 auto;" alt="ISO 14001">
                 </td>
-                <td width="52" align="right" style="width:52px;padding:2px 0 0 0;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO45001new.png" width="52" style="display:block;border:0;width:52px;height:auto;" alt="ISO 45001">
+                <td width="60" align="center" style="width:60px;padding:2px 4px 0 4px;">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO45001new.png" width="48" style="display:block;border:0;width:48px;height:auto;margin:0 auto;" alt="ISO 45001">
                 </td>
               </tr>
             </table>
           </td>
-          <td valign="middle" style="padding:10px 0 10px 18px;">
+          <td valign="middle" style="padding:10px 0 10px 14px;">
             <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
               <tr>
                 <td colspan="2" style="font-family:Arial,sans-serif;font-size:18px;font-weight:900;color:#706e6e;text-transform:uppercase;line-height:1.15;padding-bottom:2px;">
