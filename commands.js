@@ -126,7 +126,7 @@ async function inserirAssinatura(event, isAutomatico = false) {
       </table>
     </td>
     <td valign="middle" width="60" style="width:60px;background-color:transparent;padding:0;">
-      <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/newDetail.png" width="60" style="display:block;border:0;width:60px;height:auto;" alt="">
+      <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/detalheTeste.png" width="60" style="display:block;border:0;width:60px;height:auto;" alt="">
     </td>
   </tr>
   <tr>
