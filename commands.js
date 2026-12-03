@@ -85,7 +85,7 @@ async function inserirAssinatura(event, isAutomatico = false) {
             <table cellpadding="0" cellspacing="0" border="0" width="180" style="border-collapse:collapse;">
               <tr>
                 <td colspan="3" align="center" style="padding:4px 12px 6px 12px;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_LogoGEPv15.png" width="156" style="display:block;border:0;width:156px;height:auto;margin:0 auto;" alt="Grupo Engenharia EP">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/logo.png" width="156" style="display:block;border:0;width:156px;height:auto;margin:0 auto;" alt="Grupo Engenharia EP">
                 </td>
               </tr>
               <tr>
