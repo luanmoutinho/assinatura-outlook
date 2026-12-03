@@ -90,13 +90,13 @@ async function inserirAssinatura(event, isAutomatico = false) {
               </tr>
               <tr>
                 <td width="60" align="center" style="width:60px;padding:2px 4px 0 4px;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO9001new.png" width="48" style="display:block;border:0;width:48px;height:auto;margin:0 auto;" alt="ISO 9001">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO9001new.png" width="35" style="display:block;border:0;width:35px;height:auto;margin:0 auto;" alt="ISO 9001">
                 </td>
                 <td width="60" align="center" style="width:60px;padding:2px 4px 0 4px;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO14001new.png" width="48" style="display:block;border:0;width:48px;height:auto;margin:0 auto;" alt="ISO 14001">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO14001new.png" width="35" style="display:block;border:0;width:35px;height:auto;margin:0 auto;" alt="ISO 14001">
                 </td>
                 <td width="60" align="center" style="width:60px;padding:2px 4px 0 4px;">
-                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO45001new.png" width="48" style="display:block;border:0;width:48px;height:auto;margin:0 auto;" alt="ISO 45001">
+                  <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_ISO45001new.png" width="35" style="display:block;border:0;width:35px;height:auto;margin:0 auto;" alt="ISO 45001">
                 </td>
               </tr>
             </table>
