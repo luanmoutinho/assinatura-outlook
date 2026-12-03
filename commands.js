@@ -39,15 +39,15 @@ async function inserirAssinatura(event, isAutomatico = false) {
     const endereco = usuario.streetAddress || "";
 
     const linhaCargo = cargo
-      ? `<tr><td colspan="2" style="padding-top:4px;font-family:Arial,sans-serif;font-size:14px;font-weight:900;color:#706e6e;">${cargo}</td></tr>`
+      ? `<tr><td colspan="2" style="padding-top:4px;padding-bottom:2px;font-family:Arial,sans-serif;font-size:14px;font-weight:900;color:#706e6e;line-height:1.2;">${cargo}</td></tr>`
       : "";
 
     const linhaTelefone = telefone
       ? `<tr>
-          <td width="16" valign="middle" style="padding-top:5px;width:16px;text-align:center;">
+          <td width="16" valign="middle" style="padding-top:7px;width:16px;text-align:center;">
             <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/icone-telefone.png" width="14" style="display:block;border:0;margin:0 auto;" alt="">
           </td>
-          <td valign="middle" style="padding-top:5px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.2;">
+          <td valign="middle" style="padding-top:7px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.25;">
             ${telefone}
           </td>
         </tr>`
@@ -55,10 +55,10 @@ async function inserirAssinatura(event, isAutomatico = false) {
 
     const linhaEmail = email
       ? `<tr>
-          <td width="16" valign="middle" style="padding-top:5px;width:16px;text-align:center;">
+          <td width="16" valign="middle" style="padding-top:7px;width:16px;text-align:center;">
             <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/icone-email.png" width="14" style="display:block;border:0;margin:0 auto;" alt="">
           </td>
-          <td valign="middle" style="padding-top:5px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.2;">
+          <td valign="middle" style="padding-top:7px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.25;">
             <a href="mailto:${email}" style="color:#706e6e;text-decoration:none;">${email}</a>
           </td>
         </tr>`
@@ -66,10 +66,10 @@ async function inserirAssinatura(event, isAutomatico = false) {
 
     const linhaEndereco = endereco
       ? `<tr>
-          <td width="16" valign="middle" style="padding-top:5px;width:16px;text-align:center;">
+          <td width="16" valign="middle" style="padding-top:7px;width:16px;text-align:center;">
             <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/icone-local.png" width="14" style="display:block;border:0;margin:0 auto;" alt="">
           </td>
-          <td valign="middle" style="padding-top:5px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.2;">
+          <td valign="middle" style="padding-top:7px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.25;">
             ${endereco}
           </td>
         </tr>`
@@ -78,13 +78,13 @@ async function inserirAssinatura(event, isAutomatico = false) {
     const assinaturaHTML = `
 <table cellpadding="0" cellspacing="0" border="0" width="600" style="border-collapse:collapse;background-color:transparent;">
   <tr>
-    <td valign="middle" width="540" style="background-color:transparent;padding:0;">
+    <td valign="top" width="540" style="background-color:transparent;padding:0;">
       <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;background-color:transparent;">
         <tr>
-          <td valign="middle" width="180" style="width:180px;padding:10px 0;">
+          <td valign="top" width="180" style="width:180px;padding:8px 0 4px 0;">
             <table cellpadding="0" cellspacing="0" border="0" width="180" style="border-collapse:collapse;">
               <tr>
-                <td colspan="3" align="center" style="padding:0 12px 6px 12px;">
+                <td colspan="3" align="center" style="padding:4px 12px 6px 12px;">
                   <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/_LogoGEPv15.png" width="156" style="display:block;border:0;width:156px;height:auto;margin:0 auto;" alt="Grupo Engenharia EP">
                 </td>
               </tr>
@@ -101,7 +101,7 @@ async function inserirAssinatura(event, isAutomatico = false) {
               </tr>
             </table>
           </td>
-          <td valign="middle" style="padding:10px 0 10px 14px;">
+          <td valign="top" style="padding:10px 0 4px 14px;">
             <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
               <tr>
                 <td colspan="2" style="font-family:Arial,sans-serif;font-size:18px;font-weight:900;color:#706e6e;text-transform:uppercase;line-height:1.15;padding-bottom:2px;">
@@ -113,10 +113,10 @@ async function inserirAssinatura(event, isAutomatico = false) {
               ${linhaEmail}
               ${linhaEndereco}
               <tr>
-                <td width="16" valign="middle" style="padding-top:5px;width:16px;text-align:center;">
+                <td width="16" valign="middle" style="padding-top:7px;width:16px;text-align:center;">
                   <img src="https://raw.githubusercontent.com/luanmoutinho/assinaturas-fotos/refs/heads/main/icone-link.png" width="14" style="display:block;border:0;margin:0 auto;" alt="">
                 </td>
-                <td valign="middle" style="padding-top:5px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.2;">
+                <td valign="middle" style="padding-top:7px;padding-left:6px;font-family:Arial,sans-serif;font-size:12px;color:#706e6e;line-height:1.25;">
                   <a href="https://grupoengenhariaep.com.br/" style="color:#706e6e;text-decoration:none;">grupoengenhariaep.com.br</a>
                 </td>
               </tr>
@@ -130,7 +130,7 @@ async function inserirAssinatura(event, isAutomatico = false) {
     </td>
   </tr>
   <tr>
-    <td colspan="2" style="padding:8px 0 0 0;">
+    <td colspan="2" style="padding:10px 0 0 0;">
       <p style="font-family:Arial,sans-serif;font-size:8px;color:#999999;text-align:justify;line-height:1.2;margin:0;">
         Este e-mail e quaisquer arquivos transmitidos com ele são confidenciais e destinados exclusivamente ao uso do indivíduo ou entidade a quem são endereçados.
       </p>
